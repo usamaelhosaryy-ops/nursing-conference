@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الملتقى الطلابي العلمي الخامس | كلية التمريض جامعة كفر الشيخ</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0b1c33;
+      --gold: #c9a24d;
+      --light: #f5f7fa;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      direction: rtl;
+      background: var(--light);
+      color: #222;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--navy), #020b18);
+      color: white;
+      display: flex;
+      align-items: center;
+      padding: 60px 10%;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 380px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+      color: var(--gold);
+    }
+
+    .hero h2 {
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      line-height: 1.9;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 30px;
+      border-radius: 40px;
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover { transform: scale(1.05); }
+
+    /* Section */
+    section {
+      padding: 80px 10%;
+    }
+
+    section h3 {
+      font-size: 34px;
+      margin-bottom: 20px;
+      color: var(--navy);
+      position: relative;
+    }
+
+    section h3::after {
+      content: "";
+      width: 80px;
+      height: 4px;
+      background: var(--gold);
+      position: absolute;
+      bottom: -10px;
+      right: 0;
+    }
+
+    /* Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover { transform: translateY(-10px); }
+
+    .card h4 {
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    footer span { color: var(--gold); }
+
+    @media (max-width: 900px) {
+      .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      section h3::after { right: 50%; transform: translateX(50%); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <div>
+        <h1>الملتقى الطلابي العلمي الخامس</h1>
+        <h2>كلية التمريض – جامعة كفر الشيخ</h2>
+        <p>
+          Evidence-Based Nursing: From Education to Practice for Achieving Safe and Sustainable Healthcare
+        </p>
+        <a href="#about" class="btn">اكتشف الملتقى</a>
+      </div>
+      <div>
+        <img src="logo.png" alt="Conference Logo" />
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h3>عن الملتقى</h3>
+    <p>
+      يُعقد الملتقى الطلابي العلمي الخامس في إطار دعم جامعة كفر الشيخ لدور الطلاب في البحث العلمي، وتنمية قدراتهم الابتكارية وربط التعليم التمريضي بالممارسة الإكلينيكية القائمة على الأدلة العلمية.
+    </p>
+  </section>
+
+  <!-- DETAILS -->
+  <section>
+    <h3>تفاصيل المؤتمر</h3>
+    <div class="cards">
+      <div class="card"><h4>📅 الموعد</h4><p>الأحد 19 أبريل</p></div>
+      <div class="card"><h4>📍 المكان</h4><p>قاعة السمنار – كلية التمريض – جامعة كفر الشيخ</p></div>
+      <div class="card"><h4>👩‍⚕️ الفئة المستهدفة</h4><p>طلاب كليات التمريض وأعضاء هيئة التدريس</p></div>
+    </div>
+  </section>
+
+  <!-- OBJECTIVES -->
+  <section>
+    <h3>أهداف المؤتمر</h3>
+    <div class="cards">
+      <div class="card"><h4>تعزيز Evidence-Based Nursing</h4><p>ترسيخ مفهوم التمريض القائم على الأدلة العلمية لدى الطلاب.</p></div>
+      <div class="card"><h4>ربط التعليم بالممارسة</h4><p>دمج الجانب الأكاديمي مع التطبيق الإكلينيكي المبني على البحث العلمي.</p></div>
+      <div class="card"><h4>سلامة المرضى</h4><p>دعم ثقافة الجودة وتحقيق رعاية صحية آمنة ومستدامة.</p></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section>
+    <h3>معرض الصور</h3>
+    <div class="cards">
+      <div class="card"><img src="img1.jpg" style="width:100%;border-radius:12px"><p>فعاليات سابقة</p></div>
+      <div class="card"><img src="img2.jpg" style="width:100%;border-radius:12px"><p>ورش عمل</p></div>
+      <div class="card"><img src="img3.jpg" style="width:100%;border-radius:12px"><p>مشاركات طلابية</p></div>
+    </div>
+  </section>
+
+  <!-- PARTICIPATION -->
+  <section>
+    <h3>أنماط المشاركة</h3>
+    <div class="cards">
+      <div class="card">عروض تقديمية شفوية (Oral Presentations)</div>
+      <div class="card">ملصقات علمية (Poster Presentations)</div>
+      <div class="card">مشروعات طلابية مبتكرة</div>
+      <div class="card">أنشطة ثقافية وفنية ورياضية</div>
+    </div>
+  </section>
+
+  <!-- ORGANIZERS -->
+  <section>
+    <h3>إدارة المؤتمر</h3>
+    <div class="cards">
+      <div class="card"><h4>رئيس المؤتمر</h4><p>أ.د/ صباح أبو الفتوح<br>عميد كلية التمريض</p></div>
+      <div class="card"><h4>تحت رعاية</h4><p>أ.د/ <!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الملتقى الطلابي العلمي الخامس | كلية التمريض جامعة كفر الشيخ</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0b1c33;
+      --gold: #c9a24d;
+      --light: #f5f7fa;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      direction: rtl;
+      background: var(--light);
+      color: #222;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--navy), #020b18);
+      color: white;
+      display: flex;
+      align-items: center;
+      padding: 60px 10%;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 380px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+      color: var(--gold);
+    }
+
+    .hero h2 {
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      line-height: 1.9;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 30px;
+      border-radius: 40px;
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover { transform: scale(1.05); }
+
+    /* Section */
+    section {
+      padding: 80px 10%;
+    }
+
+    section h3 {
+      font-size: 34px;
+      margin-bottom: 20px;
+      color: var(--navy);
+      position: relative;
+    }
+
+    section h3::after {
+      content: "";
+      width: 80px;
+      height: 4px;
+      background: var(--gold);
+      position: absolute;
+      bottom: -10px;
+      right: 0;
+    }
+
+    /* Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover { transform: translateY(-10px); }
+
+    .card h4 {
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    footer span { color: var(--gold); }
+
+    @media (max-width: 900px) {
+      .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      section h3::after { right: 50%; transform: translateX(50%); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <div>
+        <h1>الملتقى الطلابي العلمي الخامس</h1>
+        <h2>كلية التمريض – جامعة كفر الشيخ</h2>
+        <p>
+          Evidence-Based Nursing: From Education to Practice for Achieving Safe and Sustainable Healthcare
+        </p>
+        <a href="#about" class="btn">اكتشف الملتقى</a>
+      </div>
+      <div>
+        <img src="logo.png" alt="Conference Logo" />
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h3>عن الملتقى</h3>
+    <p>
+      يُعقد الملتقى الطلابي العلمي الخامس في إطار دعم جامعة كفر الشيخ لدور الطلاب في البحث العلمي، وتنمية قدراتهم الابتكارية وربط التعليم التمريضي بالممارسة الإكلينيكية القائمة على الأدلة العلمية.
+    </p>
+  </section>
+
+  <!-- DETAILS -->
+  <section>
+    <h3>تفاصيل المؤتمر</h3>
+    <div class="cards">
+      <div class="card"><h4>📅 الموعد</h4><p>الأحد 19 أبريل</p></div>
+      <div class="card"><h4>📍 المكان</h4><p>قاعة السمنار – كلية التمريض – جامعة كفر الشيخ</p></div>
+      <div class="card"><h4>👩‍⚕️ الفئة المستهدفة</h4><p>طلاب كليات التمريض وأعضاء هيئة التدريس</p></div>
+    </div>
+  </section>
+
+  <!-- OBJECTIVES -->
+  <section>
+    <h3>أهداف المؤتمر</h3>
+    <div class="cards">
+      <div class="card"><h4>تعزيز Evidence-Based Nursing</h4><p>ترسيخ مفهوم التمريض القائم على الأدلة العلمية لدى الطلاب.</p></div>
+      <div class="card"><h4>ربط التعليم بالممارسة</h4><p>دمج الجانب الأكاديمي مع التطبيق الإكلينيكي المبني على البحث العلمي.</p></div>
+      <div class="card"><h4>سلامة المرضى</h4><p>دعم ثقافة الجودة وتحقيق رعاية صحية آمنة ومستدامة.</p></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section>
+    <h3>معرض الصور</h3>
+    <div class="cards">
+      <div class="card"><img src="img1.jpg" style="width:100%;border-radius:12px"><p>فعاليات سابقة</p></div>
+      <div class="card"><img src="img2.jpg" style="width:100%;border-radius:12px"><p>ورش عمل</p></div>
+      <div class="card"><img src="img3.jpg" style="width:100%;border-radius:12px"><p>مشاركات طلابية</p></div>
+    </div>
+  </section>
+
+  <!-- PARTICIPATION -->
+  <section>
+    <h3>أنماط المشاركة</h3>
+    <div class="cards">
+      <div class="card">عروض تقديمية شفوية (Oral Presentations)</div>
+      <div class="card">ملصقات علمية (Poster Presentations)</div>
+      <div class="card">مشروعات طلابية مبتكرة</div>
+      <div class="card">أنشطة ثقافية وفنية ورياضية</div>
+    </div>
+  </section>
+
+  <!-- ORGANIZERS -->
+  <section>
+    <h3>إدارة المؤتمر</h3>
+    <div class="cards">
+      <div class="card"><h4>رئيس المؤتمر</h4><p>أ.د/ صباح أبو الفتوح<br>عميد كلية التمريض</p></div>
+      <div class="card"><h4>تحت رعاية</h4><p>أ.د/ يحيى زكريا أحمد<br>رئيس جامعة كفر الشيخ</p></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 <span>كلية التمريض – جامعة كفر الشيخ</span></p>
+    <p>رئيس المؤتمر: أ.د/ صباح أبو الفتوح</p>
+  </footer>
+
+</body>
+</html>
+<br>رئيس جامعة كفر الشيخ</p></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 <span>كلية التمريض – جامعة كفر الشيخ</span></p>
+    <p>رئيس المؤتمر: أ.د/ صباح أبو الفتوح</p>
+  </footer>
+
+</body>
+</html>
